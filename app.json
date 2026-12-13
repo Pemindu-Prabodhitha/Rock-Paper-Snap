@@ -4,9 +4,14 @@
     "slug": "Rock-Paper-Snap",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./assets/images/icon.png",
+    "icon": "./assets/images/appIcon.jpg",
     "scheme": "rockpapersnap",
     "userInterfaceStyle": "automatic",
+    "splash":{
+      "image": "./assets/images/appIcon.jpg",
+      "resizeMode": "contain",
+      "backgroundColor": "#FFFFFF"
+    },
     "ios": {
       "icon": "./assets/expo.icon"
     },
