@@ -88,7 +88,7 @@ export default function PlayScreen() {
                 <View style={styles.playerSection}>
                     <Text style={styles.playerTitle}>YOU</Text>
                     <View style={[styles.emojiCircle, { backgroundColor: userChoice?.color }]}>
-
+                        <Text>{userChoice ? userChoice.emoji : ''}</Text>
                     </View>
                 </View>
                 <View style={styles.vsBadge}>
@@ -97,7 +97,7 @@ export default function PlayScreen() {
                 <View style={styles.playerSection}>
                     <Text style={styles.playerTitle}>COMPUTER</Text>
                     <View style={[styles.emojiCircle, { backgroundColor: computerChoice?.color }]}>
-
+                        <Text>{computerChoice ? computerChoice.emoji : ''}</Text>
                     </View>
                 </View>
             </View>
