@@ -8,12 +8,12 @@ const COLORS = {
     secondaryText : "#64748B",
     border : "#E2E8F0",
     rock : "EF4444",
-    paper : "0D9488",
-    scissor : "D97706",
-    vs : "6366F1",
-    win : "0D9488",
-    draw : "0D97706",
-    loss : "EF4444",
+    paper : "#0D9488",
+    scissor : "#D97706",
+    vs : "#6366F1",
+    win : "#0D9488",
+    draw : "#0D97706",
+    loss : "#EF4444",
 }
 const CHOICES = [
   { name: 'Rock', emoji: '✊', color: COLORS.rock },
